@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Hard Neo-Brutalist Drop Shadow -->
+  <rect x="8" y="8" width="52" height="52" fill="#000000" />
+  <!-- Main Tile Frame -->
+  <rect x="4" y="4" width="52" height="52" fill="#EEEED2" stroke="#000000" stroke-width="4" />
+  <!-- 2x2 Chessboard Checkers -->
+  <rect x="6" y="6" width="24" height="24" fill="#769656" />
+  <rect x="30" y="30" width="24" height="24" fill="#769656" />
+  <!-- Bold Amber Card/Crown Emblem -->
+  <path
+    d="M17 42 L17 24 L24 30 L30 18 L36 30 L43 24 L43 42 Z"
+    fill="#FCD34D"
+    stroke="#000000"
+    stroke-width="3.5"
+    stroke-linejoin="round"
+  />
+  <rect x="17" y="42" width="26" height="5" fill="#D97706" stroke="#000000" stroke-width="3" />
+</svg>
