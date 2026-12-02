@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-parchment text-zinc-950 font-sans transition-colors duration-150;
+  }
+
+  .dark body {
+    @apply bg-charcoal text-zinc-100;
+  }
+}
+
+/* Subtle cardstock paper grain overlay */
+.cardstock-bg {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+
+.dark .cardstock-bg {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+
+/* Neo-brutalist tactile button */
+.brutal-btn {
+  @apply border-2 border-black font-bold uppercase tracking-wide transition-all duration-100 select-none;
+  box-shadow: 4px 4px 0px #000000;
+}
+
+.brutal-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px #000000;
+}
+
+.brutal-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.brutal-btn:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+.brutal-panel {
+  @apply border-2 border-black bg-white dark:bg-zinc-900 dark:border-zinc-950;
+  box-shadow: 4px 4px 0px #000000;
+}
+
+/* Custom scrollbar for move log */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #000000;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #52525b;
+}
